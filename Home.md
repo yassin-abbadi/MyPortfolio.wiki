@@ -1,0 +1,2 @@
+Welcome to the MyPortfolio wiki!
+What's happening to the world right now? Hard, everything is becoming hard. Schools, living, and everything in between. Now that's just a joke. I'm writing this passage to see how Github's Wiki works. Peace
